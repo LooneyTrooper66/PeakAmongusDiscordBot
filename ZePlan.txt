@@ -1,0 +1,19 @@
+DISCORD BOT IDEA:
+
+- peak turned into among us (better with more people mod)
+- will need each persons ping to be only visible to them
+- randomly assign one imposter
+- imposter needs to sabotage everyone's climb without being found out
+- imposter wins if everyone dies or if they don't get voted out before the helicopter comes
+- climbers win if they make it to the peak with the imposter voted out
+- vote each time reach and light a campfire
+- vote conducted using a poll, when someone gets voted out the bot will say if it was the imposter or not 
+- if imposter voted out too early the roll gets reassigned to someone else/the imposter looses and then becomes 
+    a climber so they can all still get to the top and the run isn't wasted (give option at start of the game)
+
+
+PLANS FOR FUTURE:
+
+- add different voting options, e.g. one where its collected till the end and whoever has the most votes determines who wins or looses, <-- will need to wait till polls available to bots for this one
+    one where the imposter changes when voted out, one where the imposter just becomes a scout and the game continues and its 
+    more of a game of 'who can last the most rounds without being found out' kinda thing
